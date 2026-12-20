@@ -9,7 +9,7 @@ publish = false
 
 [dependencies]
 stylus-sdk = "=0.10.10"
-alloy-primitives = "=1.7.3"
+alloy-primitives = "=1.8.1"
 alloy-sol-types = "=1.7.3"
 
 # The stylus-sdk test VM (`stylus_sdk::testing`) for the `#[cfg(test)]` code of lessons about
